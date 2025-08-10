@@ -1,0 +1,22 @@
+﻿@{
+    ViewBag.Title = "Update";
+}
+
+<h2>Update</h2>
+
+@using (Html.BeginForm("DoUpdate", "Home", FormMethod.Post))
+{
+
+    <label> ID</label>
+    <br />
+    @Html.TextBox("ID", null, new { @class = "form control", @type = "number" });
+    <br/>
+
+    <label> FullName</label>
+    <br/>
+    @Html.TextBox("FullName", null, new { @class = "form control", @type = "text" })
+    ;
+    <br />
+    <br />
+    <button type="submit">update</button>
+}

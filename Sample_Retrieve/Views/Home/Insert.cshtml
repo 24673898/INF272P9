@@ -1,0 +1,29 @@
+﻿@{
+    ViewBag.Title = "Insert";
+}
+<h2>Insert</h2>
+
+@using (Html.BeginForm("Doinsert", "Home", FormMethod.Post))
+{
+    <label>Name</label>
+    <br />
+    @Html.TextBox("fullName", null, new { @class = "form-control", @type = "text" })
+    <br />
+
+    <label>Club Name</label>
+    <br />
+    @Html.TextBox("clubName", null, new { @class = "form-control", @type = "text" })
+    <br />
+
+    <label>Age</label>
+    <br />
+    @Html.TextBox("age", null, new { @class = "form-control", @type = "text" })
+    <br />
+
+    <label>Fee</label>
+    <br />
+    @Html.TextBox("membershipFee", null, new { @class = "form-control", @type = "text" })
+    <br />
+
+    <button type="submit">Add</button>
+}
